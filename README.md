@@ -18,3 +18,4 @@ This project implements a decentralized system that automatically transcribes me
 5. **Status Update**: Users update task statuses via the frontend, committing the state change back to the blockchain/backend.
 # Task-Scheduler-with-Blockchain
 # Task-Scheduler-with-Blockchain
+# Task-Scheduler-with-Blockchain
