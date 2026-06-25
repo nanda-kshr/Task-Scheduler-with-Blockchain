@@ -17,3 +17,4 @@ This project implements a decentralized system that automatically transcribes me
 4. **Data Aggregation**: Frontend displays task information by querying the blockchain and backend APIs.
 5. **Status Update**: Users update task statuses via the frontend, committing the state change back to the blockchain/backend.
 # Task-Scheduler-with-Blockchain
+# Task-Scheduler-with-Blockchain
